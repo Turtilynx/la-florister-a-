@@ -1,0 +1,1139 @@
+<html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Jardín de Camas — Floristería Boutique desde 1987 | Camas, Sevilla</title>
+  <link rel="stylesheet" href="/src/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;family=Raleway:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-rosa-empolvado selection:text-on-rosa-empolvado">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header class="sticky top-0 z-40 bg-blanco-calido border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between gap-6">
+        <!-- Logotipo -->
+        <a href="#inicio" class="flex items-center gap-3 shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-verde-bosque rounded-sm">
+          <span class="flex h-10 w-10 items-center justify-center rounded-full bg-verde-bosque text-on-verde-bosque">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">spa</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-verde-bosque leading-tight">El Jardín de Camas</span>
+            <span class="font-label text-label-sm text-on-surface-variant">Camas · Sevilla · Desde 1987</span>
+          </div>
+        </a>
+
+        <!-- Menú escritorio -->
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7">
+          <a href="#inicio" class="font-label text-label-lg text-verde-bosque hover:text-secondary transition-colors duration-state-change">Inicio</a>
+          <a href="#historia" class="font-label text-label-lg text-on-surface-variant hover:text-verde-bosque transition-colors duration-state-change">Nuestra historia</a>
+          <a href="#catalogo" class="font-label text-label-lg text-on-surface-variant hover:text-verde-bosque transition-colors duration-state-change">Catálogo</a>
+          <a href="#servicios" class="font-label text-label-lg text-on-surface-variant hover:text-verde-bosque transition-colors duration-state-change">Servicios</a>
+          <a href="#tecnologia" class="font-label text-label-lg text-on-surface-variant hover:text-verde-bosque transition-colors duration-state-change">Tecnología</a>
+          <a href="#contacto" class="font-label text-label-lg text-on-surface-variant hover:text-verde-bosque transition-colors duration-state-change">Contacto</a>
+        </nav>
+
+        <!-- Botón destacado + toggle móvil -->
+        <div class="flex items-center gap-3">
+          <a href="#catalogo" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center rounded-full bg-verde-bosque text-on-verde-bosque px-5 py-2.5 transition-colors duration-state-change hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-verde-bosque">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Descubrir catálogo</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full border border-outline-variant bg-blanco-calido text-verde-bosque hover:bg-beige transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menú móvil desplegable -->
+      <div id="mobile-menu" hidden class="lg:hidden border-t border-outline-variant bg-blanco-calido px-6 py-5">
+        <nav aria-label="Navegación móvil" class="flex flex-col gap-4">
+          <a href="#inicio" class="mobile-nav-link font-label text-label-lg text-verde-bosque">Inicio</a>
+          <a href="#historia" class="mobile-nav-link font-label text-label-lg text-on-surface-variant">Nuestra historia</a>
+          <a href="#catalogo" class="mobile-nav-link font-label text-label-lg text-on-surface-variant">Catálogo</a>
+          <a href="#servicios" class="mobile-nav-link font-label text-label-lg text-on-surface-variant">Servicios</a>
+          <a href="#tecnologia" class="mobile-nav-link font-label text-label-lg text-on-surface-variant">Tecnología</a>
+          <a href="#contacto" class="mobile-nav-link font-label text-label-lg text-on-surface-variant">Contacto</a>
+          <a href="#catalogo" class="mobile-nav-link inline-flex items-center justify-center rounded-full bg-verde-bosque text-on-verde-bosque px-5 py-2.5 font-label text-label-lg mt-2">Descubrir catálogo</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. PORTADA / HERO -->
+      <section id="inicio" class="relative overflow-hidden bg-verde-bosque">
+        <div class="relative min-h-[560px] lg:min-h-[680px] flex items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9TwLcyiXg31n4VmKEB6XN_-nx3Z3ONFAnkwjueMbRrnR6TsqbTxgumgSndLiZRNMxcmdPRI9yYhtWmHCXRk3hx6x7nSN0qGt2IsJ0AL6wSI4D08Dn7jM5osJ98qXNS1f7gjGkKZbq8FdeRj6Tz4plx1mHs-Dqt2LOEbH_BPUv4Sa6QbLQQdF-WOF9_x46eV7sZ7w9e-9AWMKJ-kDevlzdMo5Dgc_0p0zHR_vVIFQ-1GnQCAkopg" alt="Ramo floral artesanal de El Jardín de Camas con rosas de jardín color crema, ranúnculos rosa empolvado y eucalipto" class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-verde-bosque/65"></div>
+
+          <div class="relative z-10 max-w-7xl mx-auto w-full px-6 lg:px-12 py-20 lg:py-28">
+            <div class="max-w-2xl flex flex-col gap-6">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="self-start inline-flex items-center gap-2 rounded-full bg-rosa-empolvado text-on-rosa-empolvado px-4 py-1.5">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">eco</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Camas, Sevilla · Tradición floral desde 1987</span>
+              </span>
+
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-blanco-calido text-balance">
+                Las flores cuentan historias. Nosotros las hacemos inolvidables
+              </h1>
+
+              <p class="font-body text-body-lg text-crema text-pretty max-w-xl">
+                Desde 1987, creando composiciones florales para acompañar los momentos más especiales.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="#catalogo" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-blanco-calido text-verde-bosque px-7 py-3.5 transition-colors duration-state-change hover:bg-beige focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blanco-calido">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Explorar productos</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="#asistente-ia" class="inline-flex items-center justify-center gap-2 rounded-full border border-blanco-calido text-blanco-calido px-6 py-3.5 transition-colors duration-state-change hover:bg-blanco-calido/15">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                  <span class="font-label text-label-lg">Asistente floral IA</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRESENTACIÓN DE LA EMPRESA (DESDE 1987) -->
+      <section id="historia" class="py-20 lg:py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6">
+            <div class="rounded-xl overflow-hidden border border-outline-variant bg-blanco-calido p-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3PFAvUT_kq-_kIoD3jzo-3dvnTA0lp4tBhTByXizJRixblOqmad1ZDqDMWwTuP6oW8fu0BA1mcEUxgWHXNes-EhUaxkvXI2qk_mW6P_10RjfNPTbiB0NYD5xLcAferRbM7s5Kb8D9yCX307KiuFP_FkgZ5DfXv6MdGujrjyfLALQYPCfM-wYirEqjaWQc7uk-1Nbp-5pK1mBSwiFaSYMFDecWLOyTPAWh_lytKoCEhcjGUKXQtuO4" alt="Taller floral tradicional de El Jardín de Camas con flores frescas y herramientas artesanales" class="w-full aspect-[4/3] object-cover rounded-lg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <span class="font-label text-label-sm uppercase tracking-widest text-secondary">Nuestra historia · Desde 1987</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-verde-bosque text-balance">
+              Casi cuatro décadas de oficio floral en el corazón de Camas
+            </h2>
+            <p class="font-body text-body-lg text-on-surface text-pretty">
+              En El Jardín de Camas llevamos desde 1987 seleccionando cada tallo con mimo, escuchando a nuestros vecinos de Sevilla y transformando emociones en arreglos que perduran en la memoria.
+            </p>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              Hoy damos un paso adelante uniendo nuestra esencia artesanal con la innovación digital: asesoramiento inteligente, trazabilidad transparente de cada flor y experiencias 3D para que elijas con total serenidad.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+              <div class="rounded-md bg-beige p-4 flex flex-col gap-1">
+                <span class="font-headline text-headline-md text-verde-bosque tabular-nums">1987</span>
+                <span class="font-body text-body-sm text-on-beige">Año de fundación en Camas</span>
+              </div>
+              <div class="rounded-md bg-beige p-4 flex flex-col gap-1">
+                <span class="font-headline text-headline-md text-verde-bosque tabular-nums">6</span>
+                <span class="font-body text-body-sm text-on-beige">Líneas de arte floral</span>
+              </div>
+              <div class="rounded-md bg-beige p-4 flex flex-col gap-1">
+                <span class="font-headline text-headline-md text-verde-bosque tabular-nums">100%</span>
+                <span class="font-body text-body-sm text-on-beige">Atención cercana y a medida</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. CATÁLOGO DE FLORES -->
+      <section id="catalogo" class="py-20 lg:py-24 bg-surface-container-low border-y border-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-10">
+
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <span class="font-label text-label-sm uppercase tracking-widest text-secondary">Catálogo floral</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-verde-bosque text-balance">
+                Composiciones para cada momento de la vida
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                Explora nuestras seis especialidades. Puedes filtrar por categoría, consultar cada detalle o escribirnos directamente por WhatsApp para personalizar tu encargo.
+              </p>
+            </div>
+
+            <div class="rounded-md bg-blanco-calido border border-outline-variant px-4 py-3 flex items-center gap-2.5 self-start">
+              <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">edit_note</span>
+              <span class="font-body text-body-sm text-on-surface-variant">
+                Catálogo de demostración editable · Precios bajo consulta
+              </span>
+            </div>
+          </div>
+
+          <!-- Productos destacados -->
+          <div id="servicios" class="rounded-xl bg-beige p-6 lg:p-8 flex flex-col gap-6">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-title-lg text-verde-bosque" aria-hidden="true">workspace_premium</span>
+                <h3 class="font-headline text-headline-md text-verde-bosque">Productos destacados de temporada</h3>
+              </div>
+              <span class="rounded-full bg-rosa-empolvado text-on-rosa-empolvado px-3 py-1 font-label text-label-sm">Selección del taller</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+              <article class="rounded-lg bg-blanco-calido border border-outline-variant p-5 flex flex-col sm:flex-row gap-5 items-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvH5avFo3HRzgPsMkrBufxTbG4uL9vYaKyO2BEIxqnxx2bA9cMYLPUNPTrFjSViRxLvfd5lDBEsy3ac6wcrDWuTL5TMzoRTbdsDjUvhPSsB5gwxCQLm2V3JOXfvJNbvf18IMt3kU4N8aq3UujG6sGD3haE4Hzuo1k-uLTFIp1y8huk_yL6oarbwKf8d2Fz-oAXSA_hQwrQvlIid-sRG5bQwVb5xNm5-Z6nKg0x5_8GUPthymrwGgQh47di8a2F" alt="Ramo Silvestre Aljarafe" class="w-full sm:w-40 aspect-[4/3] object-cover rounded-md shrink-0">
+                <div class="flex flex-col gap-2 flex-1">
+                  <span class="font-label text-label-sm text-secondary">Ramos de flores naturales</span>
+                  <h4 class="font-title text-title-lg text-verde-bosque">Ramo Silvestre Aljarafe</h4>
+                  <p class="font-body text-body-sm text-on-surface-variant">Rosas de jardín crema, manzanilla y eucalipto fresco envuelto en lino natural.</p>
+                  <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+                    <span class="font-label text-label-sm text-verde-bosque">Consultar precio (ejemplo editable)</span>
+                    <a href="https://wa.me/34695636349?text=Hola%2C%20me%20gustar%C3%ADa%20consultar%20por%20el%20Ramo%20Silvestre%20Aljarafe" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-verde-bosque underline underline-offset-4 hover:text-secondary">Consultar por WhatsApp</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="rounded-lg bg-blanco-calido border border-outline-variant p-5 flex flex-col sm:flex-row gap-5 items-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgCEIXNovss7RQzoUydzExezIt4-l9gWJ6QWTubN2CtO3eVunX39kXDoDFTe8JsU6f0AhXMvRoF3nWGfKRaKgX_GcjM8Ey7lKZuPwBkvUnu6ob6CruUx--l46ErOvgzklk2t2Wi-XHZx2hRFLmENR6m51nDYX_-wWa3Ege_hfUWyE1NbvyCgtvNvL3z25UmMMI_cb6-8Kiyd_svYWMTOKG5sqHwKbf2bAX3IkUcKyaHmQBxmkgrL7c79Q" alt="Ramo de Novia Triana" class="w-full sm:w-40 aspect-[4/3] object-cover rounded-md shrink-0">
+                <div class="flex flex-col gap-2 flex-1">
+                  <span class="font-label text-label-sm text-secondary">Ramos de novia</span>
+                  <h4 class="font-title text-title-lg text-verde-bosque">Ramo de Novia Azahar</h4>
+                  <p class="font-body text-body-sm text-on-surface-variant">Diseño nupcial a medida con rosas inglesas marfil, astilbe rosado y cinta de seda.</p>
+                  <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+                    <span class="font-label text-label-sm text-verde-bosque">Consultar precio (ejemplo editable)</span>
+                    <a href="https://wa.me/34695636349?text=Hola%2C%20me%20gustar%C3%ADa%20consultar%20por%20el%20Ramo%20de%20Novia%20Azahar" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-verde-bosque underline underline-offset-4 hover:text-secondary">Consultar por WhatsApp</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Filtros por categoría -->
+          <div role="group" aria-label="Filtrar catálogo por categoría" class="flex flex-wrap items-center gap-2.5">
+            <button type="button" data-filter="todos" aria-pressed="true" class="catalog-filter rounded-full bg-verde-bosque text-on-verde-bosque px-4 py-2 font-label text-label-lg transition-colors duration-state-change">
+              Todos
+            </button>
+            <button type="button" data-filter="ramos-naturales" aria-pressed="false" class="catalog-filter rounded-full border border-outline-variant bg-blanco-calido text-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change hover:bg-beige">
+              Ramos de flores naturales
+            </button>
+            <button type="button" data-filter="flores-regalo" aria-pressed="false" class="catalog-filter rounded-full border border-outline-variant bg-blanco-calido text-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change hover:bg-beige">
+              Flores para regalo
+            </button>
+            <button type="button" data-filter="coronas-funerarios" aria-pressed="false" class="catalog-filter rounded-full border border-outline-variant bg-blanco-calido text-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change hover:bg-beige">
+              Coronas y centros funerarios
+            </button>
+            <button type="button" data-filter="ramos-novia" aria-pressed="false" class="catalog-filter rounded-full border border-outline-variant bg-blanco-calido text-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change hover:bg-beige">
+              Ramos de novia
+            </button>
+            <button type="button" data-filter="decoracion-iglesias" aria-pressed="false" class="catalog-filter rounded-full border border-outline-variant bg-blanco-calido text-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change hover:bg-beige">
+              Decoración de iglesias y salones
+            </button>
+            <button type="button" data-filter="flores-tela" aria-pressed="false" class="catalog-filter rounded-full border border-outline-variant bg-blanco-calido text-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change hover:bg-beige">
+              Flores de tela
+            </button>
+          </div>
+
+          <!-- Grid de productos -->
+          <div id="catalog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+
+            <!-- Producto 1 -->
+            <article data-category="ramos-naturales" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card rounded-lg bg-blanco-calido border border-outline-variant overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] w-full bg-beige overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvH5avFo3HRzgPsMkrBufxTbG4uL9vYaKyO2BEIxqnxx2bA9cMYLPUNPTrFjSViRxLvfd5lDBEsy3ac6wcrDWuTL5TMzoRTbdsDjUvhPSsB5gwxCQLm2V3JOXfvJNbvf18IMt3kU4N8aq3UujG6sGD3haE4Hzuo1k-uLTFIp1y8huk_yL6oarbwKf8d2Fz-oAXSA_hQwrQvlIid-sRG5bQwVb5xNm5-Z6nKg0x5_8GUPthymrwGgQh47di8a2F" alt="Ramos de flores naturales — Brisa de Primavera" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 flex flex-col gap-3">
+                  <header class="flex flex-col gap-1">
+                    <span class="font-label text-label-sm text-secondary">Ramos de flores naturales</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-verde-bosque">Ramo Brisa de Camas</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Consultar precio · Demo editable</p>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    Combinación fresca de rosas de jardín, manzanilla silvestre y eucalipto verde salvia recolectado en el día.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-6 pb-6 pt-2 flex flex-wrap items-center gap-3">
+                <button type="button" data-product="Ramo Brisa de Camas" data-category-label="Ramos de flores naturales" data-desc="Composición artesanal con flor fresca de temporada, tallos seleccionados y envoltorio en papel kraft y lino natural. Tamaño y flores personalizables." class="detail-btn inline-flex items-center justify-center rounded-full border border-verde-bosque text-verde-bosque px-4 py-2 transition-colors duration-state-change hover:bg-beige">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Ver detalles</span>
+                </button>
+                <a href="https://wa.me/34695636349?text=Hola%2C%20quisiera%20consultar%20precio%20del%20Ramo%20Brisa%20de%20Camas" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-full bg-verde-bosque text-on-verde-bosque px-4 py-2 transition-colors duration-state-change hover:bg-secondary">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Producto 2 -->
+            <article data-category="flores-regalo" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card rounded-lg bg-blanco-calido border border-outline-variant overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] w-full bg-beige overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvInwVjRh0gUmm_uun6me1GtV033QJguvcIU80MgLoIvSjWtLGfJ-jo9dMojnvRNoYgklURu8XxvpooLy2t9itfXuDEA5u5hIPG-54Gtuv9HsFfYZcteD3AEq7hu7p7b-yCEY8ylI77gpeKIUbYKjHxgJoniSx34VVDgr1ljFHtS9Pk-PwXjxYdAdbxJBN6q4rpmTDnboZfUyjQk-x9s7wT0PRZWs85RZJRvI-N0mk_PVuTmx4y-z63Edj" alt="Flores para regalo — Centro Cerámica Guadalquivir" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 flex flex-col gap-3">
+                  <header class="flex flex-col gap-1">
+                    <span class="font-label text-label-sm text-secondary">Flores para regalo</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-verde-bosque">Centro Cerámica &amp; Peonías</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Consultar precio · Demo editable</p>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    Arreglo listo para lucir en jarrón cerámico artesanal con peonías rosa empolvado, lisianthus y ramas de olivo.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-6 pb-6 pt-2 flex flex-wrap items-center gap-3">
+                <button type="button" data-product="Centro Cerámica &amp; Peonías" data-category-label="Flores para regalo" data-desc="Ideal para cumpleaños, agradecimientos y aniversarios. Incluye jarrón cerámico reutilizable y tarjeta dedicatoria escrita a mano." class="detail-btn inline-flex items-center justify-center rounded-full border border-verde-bosque text-verde-bosque px-4 py-2 transition-colors duration-state-change hover:bg-beige">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Ver detalles</span>
+                </button>
+                <a href="https://wa.me/34695636349?text=Hola%2C%20quisiera%20consultar%20precio%20del%20Centro%20Cer%C3%A1mica%20y%20Peon%C3%ADas" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-full bg-verde-bosque text-on-verde-bosque px-4 py-2 transition-colors duration-state-change hover:bg-secondary">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Producto 3 -->
+            <article data-category="coronas-funerarios" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card rounded-lg bg-blanco-calido border border-outline-variant overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] w-full bg-beige overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUh27Uyp72Ygxsvi-8QEfc7RgCVUQMrPPe3J41YNf4pm7ZGufNO0XCmDNM2cpOXgQkrwhP7NgYq0lAhtt1thRh7vXR5j7eK3VaawnClCKOXk6ms7vsrRDJ8OtsivRoCpcgi-Q6CqhKUN2Fr6xEGln2RehCLsDHxir9GcKJbxmqZ60hA0NydQ4tG7cXL9EdQKGcKdw3ol3LuYXg9pXVMfQ5NZ4U7VZkFJJekhSc4O4cKEaHhgfWDU_wV14bwg5sGeRY" alt="Coronas y centros funerarios — Corona Serenidad Blanca" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 flex flex-col gap-3">
+                  <header class="flex flex-col gap-1">
+                    <span class="font-label text-label-sm text-secondary">Coronas y centros funerarios</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-verde-bosque">Corona Serenidad Blanca</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Consultar precio · Demo editable</p>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    Tributo respetuoso elaborado con rosas blancas, lilium y verde eucalipto, con entrega urgente en tanatorios de Sevilla.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-6 pb-6 pt-2 flex flex-wrap items-center gap-3">
+                <button type="button" data-product="Corona Serenidad Blanca" data-category-label="Coronas y centros funerarios" data-desc="Elaboración prioritaria y respetuosa con cinta conmemorativa personalizada. Servicio directo a tanatorios de Camas y Sevilla." class="detail-btn inline-flex items-center justify-center rounded-full border border-verde-bosque text-verde-bosque px-4 py-2 transition-colors duration-state-change hover:bg-beige">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Ver detalles</span>
+                </button>
+                <a href="https://wa.me/34695636349?text=Hola%2C%20quisiera%20consultar%20por%20la%20Corona%20Serenidad%20Blanca" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-full bg-verde-bosque text-on-verde-bosque px-4 py-2 transition-colors duration-state-change hover:bg-secondary">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Producto 4 -->
+            <article data-category="ramos-novia" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card rounded-lg bg-blanco-calido border border-outline-variant overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] w-full bg-beige overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgCEIXNovss7RQzoUydzExezIt4-l9gWJ6QWTubN2CtO3eVunX39kXDoDFTe8JsU6f0AhXMvRoF3nWGfKRaKgX_GcjM8Ey7lKZuPwBkvUnu6ob6CruUx--l46ErOvgzklk2t2Wi-XHZx2hRFLmENR6m51nDYX_-wWa3Ege_hfUWyE1NbvyCgtvNvL3z25UmMMI_cb6-8Kiyd_svYWMTOKG5sqHwKbf2bAX3IkUcKyaHmQBxmkgrL7c79Q" alt="Ramos de novia — Ramo Nupcial Jardín de Seda" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 flex flex-col gap-3">
+                  <header class="flex flex-col gap-1">
+                    <span class="font-label text-label-sm text-secondary">Ramos de novia</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-verde-bosque">Ramo Nupcial Jardín de Seda</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Consultar precio · Demo editable</p>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    Composición romántica en marfil y rosa empolvado con cinta de seda caída, diseñada tras entrevista personalizada con la novia.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-6 pb-6 pt-2 flex flex-wrap items-center gap-3">
+                <button type="button" data-product="Ramo Nupcial Jardín de Seda" data-category-label="Ramos de novia" data-desc="Incluye prueba previa de estilo en tienda, prendido a juego y conservación optimizada hasta el momento de la ceremonia." class="detail-btn inline-flex items-center justify-center rounded-full border border-verde-bosque text-verde-bosque px-4 py-2 transition-colors duration-state-change hover:bg-beige">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Ver detalles</span>
+                </button>
+                <a href="https://wa.me/34695636349?text=Hola%2C%20quisiera%20consultar%20por%20el%20Ramo%20Nupcial%20Jard%C3%ADn%20de%20Seda" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-full bg-verde-bosque text-on-verde-bosque px-4 py-2 transition-colors duration-state-change hover:bg-secondary">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Producto 5 -->
+            <article data-category="decoracion-iglesias" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card rounded-lg bg-blanco-calido border border-outline-variant overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] w-full bg-beige overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAKShIXZZWc4yieTVK4kPJPlJth0st6rPTM92pHezI77KlLDHW57Z6yyTxvI-_HrtHHG9OA4B8eYxzeBoqjNyCvlwvExxcSNL6JkhYSuOT9IO-Z7pt_LVX913PiRihlOT71gzXA4jBZWYV66DHNYrf_Xq3b9PyPCngaRKGdBQcKffSaKa68n3w0F8VVSatPu3A-JFdNL4LwVeh_6fuIN1mH-3XrxE8qUFZhoiW7cRccpUrC_difTkMEVBmTfDWNYRTrQQ" alt="Decoración de iglesias y salones — Altar &amp; Pasillo Andaluz" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 flex flex-col gap-3">
+                  <header class="flex flex-col gap-1">
+                    <span class="font-label text-label-sm text-secondary">Decoración de iglesias y salones</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-verde-bosque">Altar &amp; Pasillo Andaluz</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Consultar precio · Demo editable</p>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    Arquitectura floral para ceremonias y banquetes con hortensias blancas, rosas crema y guirnaldas de olivo natural.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-6 pb-6 pt-2 flex flex-wrap items-center gap-3">
+                <button type="button" data-product="Altar &amp; Pasillo Andaluz" data-category-label="Decoración de iglesias y salones" data-desc="Montaje completo en iglesias, haciendas y salones de Sevilla y el Aljarafe, adaptado a la arquitectura de cada espacio." class="detail-btn inline-flex items-center justify-center rounded-full border border-verde-bosque text-verde-bosque px-4 py-2 transition-colors duration-state-change hover:bg-beige">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Ver detalles</span>
+                </button>
+                <a href="https://wa.me/34695636349?text=Hola%2C%20quisiera%20consultar%20por%20Decoraci%C3%B3n%20de%20iglesias%20y%20salones" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-full bg-verde-bosque text-on-verde-bosque px-4 py-2 transition-colors duration-state-change hover:bg-secondary">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Producto 6 -->
+            <article data-category="flores-tela" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card rounded-lg bg-blanco-calido border border-outline-variant overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] w-full bg-beige overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRki3uQzTItc8qJp95P98ouJUri2-K5dGcIzi4n-uKqgZzCET_FImOjBBxM3NY2B6Tgec3QQUFbl89OQRrhg09nL3VHCwjCDigSukh6uBGteaZdUCAMm8bmiFXXY07w-j3Bzx8qbz-LtRv6-ebc9oWI1mEmsnhtjHaVTdm9BZVJj3ZGMLn-aLcFlZ0s_KIIBPmT405lr90_GIvtWt6zLYMI5VMRO2D4uz4rHiyxuf-Y8huTi3fVIh2xDI" alt="Flores de tela — Composición Botánica Permanente" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 flex flex-col gap-3">
+                  <header class="flex flex-col gap-1">
+                    <span class="font-label text-label-sm text-secondary">Flores de tela</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-verde-bosque">Composición Botánica Permanente</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Consultar precio · Demo editable</p>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    Flores de tela de alta realismo y tacto natural en tonos empolvados y crema para hogares, recepciones y espacios duraderos.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-6 pb-6 pt-2 flex flex-wrap items-center gap-3">
+                <button type="button" data-product="Composición Botánica Permanente" data-category-label="Flores de tela" data-desc="Solución decorativa sin mantenimiento con acabado textil botánico de primera calidad. Ideal para interiores luminosos y comercios." class="detail-btn inline-flex items-center justify-center rounded-full border border-verde-bosque text-verde-bosque px-4 py-2 transition-colors duration-state-change hover:bg-beige">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Ver detalles</span>
+                </button>
+                <a href="https://wa.me/34695636349?text=Hola%2C%20quisiera%20consultar%20por%20Flores%20de%20tela" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-full bg-verde-bosque text-on-verde-bosque px-4 py-2 transition-colors duration-state-change hover:bg-secondary">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Consultar por WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. INTELIGENCIA ARTIFICIAL -->
+      <section id="asistente-ia" class="py-20 lg:py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-10">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <span class="font-label text-label-sm uppercase tracking-widest text-secondary">Inteligencia artificial</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-verde-bosque text-balance">
+              Tu asistente floral inteligente
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              Orientación personalizada al instante para nuestros clientes y un panel privado de análisis empresarial para la gestión del taller.
+            </p>
+          </div>
+
+          <!-- Pestañas: Asistente público vs Panel privado de administración -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-6">
+            <div role="tablist" aria-label="Modos de Inteligencia Artificial" class="inline-flex flex-wrap gap-2 rounded-full bg-beige p-1.5 self-start">
+              <button role="tab" id="tab-asistente" aria-selected="true" aria-controls="panel-asistente" tabindex="0" class="ai-tab rounded-full bg-blanco-calido text-verde-bosque px-5 py-2.5 shadow-sm transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Asistente floral (Clientes)</span>
+              </button>
+              <button role="tab" id="tab-admin" aria-selected="false" aria-controls="panel-admin" tabindex="-1" class="ai-tab inline-flex items-center gap-2 rounded-full text-on-surface-variant px-5 py-2.5 transition-colors duration-state-change hover:text-verde-bosque">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">lock</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Panel privado de administración</span>
+              </button>
+            </div>
+
+            <!-- Panel 1: Asistente floral virtual -->
+            <div role="tabpanel" id="panel-asistente" aria-labelledby="tab-asistente" tabindex="0" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              <!-- Chat interactivo -->
+              <div class="lg:col-span-7 rounded-xl bg-blanco-calido border border-outline-variant overflow-hidden flex flex-col">
+                <div class="bg-verde-bosque text-on-verde-bosque px-6 py-4 flex items-center justify-between">
+                  <div class="flex items-center gap-3">
+                    <span class="flex h-9 w-9 items-center justify-center rounded-full bg-rosa-empolvado text-on-rosa-empolvado">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                    </span>
+                    <div>
+                      <p class="font-title text-title-md text-blanco-calido">Asistente Floral · El Jardín de Camas</p>
+                      <p class="font-body text-body-sm text-verde-salvia">En línea · Recomendaciones a medida</p>
+                    </div>
+                  </div>
+                  <span class="rounded-full bg-secondary px-3 py-1 font-label text-label-sm text-on-secondary">IA</span>
+                </div>
+
+                <div id="ai-chat-messages" class="p-6 flex flex-col gap-4 min-h-[280px] max-h-[360px] overflow-y-auto bg-surface-container-lowest">
+                  <div class="flex items-start gap-3 max-w-lg">
+                    <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-secondary-container text-on-secondary-container">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">local_florist</span>
+                    </span>
+                    <div class="rounded-lg bg-beige text-on-beige px-4 py-3">
+                      <p class="font-body text-body-md">
+                        «¡Hola! Soy tu asistente floral. ¿Qué ocasión quieres celebrar? Te ayudaré a encontrar las flores perfectas»
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Sugerencias rápidas -->
+                <div class="px-6 py-3 border-t border-outline-variant bg-surface-container-low flex flex-wrap gap-2">
+                  <button type="button" data-prompt="Busco un ramo para aniversario" class="ai-quick-btn rounded-full border border-outline-variant bg-blanco-calido px-3.5 py-1.5 font-label text-label-sm text-verde-bosque hover:bg-beige transition-colors duration-state-change">
+                    Aniversario o regalo
+                  </button>
+                  <button type="button" data-prompt="Qué flores de temporada recomendáis" class="ai-quick-btn rounded-full border border-outline-variant bg-blanco-calido px-3.5 py-1.5 font-label text-label-sm text-verde-bosque hover:bg-beige transition-colors duration-state-change">
+                    Flores de temporada
+                  </button>
+                  <button type="button" data-prompt="Necesito asesoramiento para ramo de novia" class="ai-quick-btn rounded-full border border-outline-variant bg-blanco-calido px-3.5 py-1.5 font-label text-label-sm text-verde-bosque hover:bg-beige transition-colors duration-state-change">
+                    Ramo de novia
+                  </button>
+                  <button type="button" data-prompt="Cuáles son los ramos más vendidos" class="ai-quick-btn rounded-full border border-outline-variant bg-blanco-calido px-3.5 py-1.5 font-label text-label-sm text-verde-bosque hover:bg-beige transition-colors duration-state-change">
+                    Más vendidos
+                  </button>
+                </div>
+
+                <form id="ai-chat-form" class="p-4 border-t border-outline-variant bg-blanco-calido flex items-center gap-3">
+                  <label for="ai-chat-input" class="sr-only">Escribe tu consulta floral</label>
+                  <input id="ai-chat-input" type="text" placeholder="Ej. Ramo en tonos suaves para un cumpleaños..." class="flex-1 rounded-full border border-outline-variant bg-surface px-4 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-verde-bosque focus:ring-verde-bosque">
+                  <button type="submit" class="inline-flex items-center justify-center gap-1.5 rounded-full bg-verde-bosque text-on-verde-bosque px-5 py-2.5 font-label text-label-lg hover:bg-secondary transition-colors duration-state-change">
+                    <span>Enviar</span>
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">send</span>
+                  </button>
+                </form>
+              </div>
+
+              <!-- Tendencias, temporada y más vendidos -->
+              <div class="lg:col-span-5 flex flex-col gap-6">
+                <article class="rounded-xl bg-blanco-calido border border-outline-variant p-6 flex flex-col gap-4">
+                  <div class="flex items-center justify-between">
+                    <h3 class="font-title text-title-lg text-verde-bosque">Tendencias y flores de temporada</h3>
+                    <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">eco</span>
+                  </div>
+                  <ul class="flex flex-col gap-3">
+                    <li class="flex items-start justify-between gap-4 border-b border-outline-variant pb-3">
+                      <div>
+                        <p class="font-title text-title-md text-on-surface">Ranúnculo &amp; Rosa de jardín</p>
+                        <p class="font-body text-body-sm text-on-surface-variant">Tonos crema y rosa empolvado de alta demanda</p>
+                      </div>
+                      <span class="rounded-full bg-secondary-container text-on-secondary-container px-3 py-1 font-label text-label-sm shrink-0">En temporada</span>
+                    </li>
+                    <li class="flex items-start justify-between gap-4">
+                      <div>
+                        <p class="font-title text-title-md text-on-surface">Eucalipto &amp; Olivo andaluz</p>
+                        <p class="font-body text-body-sm text-on-surface-variant">Base botánica duradera para centros y ramos</p>
+                      </div>
+                      <span class="rounded-full bg-secondary-container text-on-secondary-container px-3 py-1 font-label text-label-sm shrink-0">Kilómetro 0</span>
+                    </li>
+                  </ul>
+                </article>
+
+                <article class="rounded-xl bg-beige p-6 flex flex-col gap-4">
+                  <div class="flex items-center justify-between">
+                    <h3 class="font-title text-title-lg text-verde-bosque">Composiciones más solicitadas</h3>
+                    <span class="material-symbols-outlined text-title-md text-verde-bosque" aria-hidden="true">trending_up</span>
+                  </div>
+                  <div class="flex flex-col gap-3">
+                    <div class="rounded-lg bg-blanco-calido px-4 py-3 flex items-center justify-between">
+                      <span class="font-body text-body-md text-on-surface">1. Ramo Brisa de Camas</span>
+                      <span class="font-label text-label-sm text-secondary">Muy solicitado</span>
+                    </div>
+                    <div class="rounded-lg bg-blanco-calido px-4 py-3 flex items-center justify-between">
+                      <span class="font-body text-body-md text-on-surface">2. Centro Cerámica &amp; Peonías</span>
+                      <span class="font-label text-label-sm text-secondary">Regalo favorito</span>
+                    </div>
+                    <div class="rounded-lg bg-blanco-calido px-4 py-3 flex items-center justify-between">
+                      <span class="font-body text-body-md text-on-surface">3. Ramo Nupcial Jardín de Seda</span>
+                      <span class="font-label text-label-sm text-secondary">Bodas Sevilla</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Panel 2: Panel privado de administración -->
+            <div role="tabpanel" id="panel-admin" aria-labelledby="tab-admin" tabindex="0" hidden class="rounded-xl bg-blanco-calido border-2 border-verde-bosque p-6 lg:p-8 flex flex-col gap-8">
+              <div class="flex flex-wrap items-center justify-between gap-4 border-b border-outline-variant pb-5">
+                <div class="flex items-center gap-3">
+                  <span class="flex h-10 w-10 items-center justify-center rounded-full bg-verde-bosque text-on-verde-bosque">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+                  </span>
+                  <div>
+                    <h3 class="font-title text-title-lg text-verde-bosque">Panel Privado de Administración · Analítica Empresarial</h3>
+                    <p class="font-body text-body-sm text-on-surface-variant">Vista interna reservada para dirección (datos simulados de demostración)</p>
+                  </div>
+                </div>
+                <span class="rounded-full bg-verde-bosque text-on-verde-bosque px-4 py-1.5 font-label text-label-sm">Acceso privado</span>
+              </div>
+
+              <!-- KPIs -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="rounded-lg bg-surface p-4 border border-outline-variant">
+                  <p class="font-label text-label-sm text-on-surface-variant">Pedidos mensuales (demo)</p>
+                  <p class="font-headline text-headline-md text-verde-bosque tabular-nums mt-1">184</p>
+                  <p class="font-body text-body-sm text-success mt-1">+14% vs mes anterior</p>
+                </div>
+                <div class="rounded-lg bg-surface p-4 border border-outline-variant">
+                  <p class="font-label text-label-sm text-on-surface-variant">Categoría líder</p>
+                  <p class="font-title text-title-lg text-verde-bosque mt-1">Ramos naturales</p>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-1">42% del volumen total</p>
+                </div>
+                <div class="rounded-lg bg-surface p-4 border border-outline-variant">
+                  <p class="font-label text-label-sm text-on-surface-variant">Consultas por IA / WhatsApp</p>
+                  <p class="font-headline text-headline-md text-verde-bosque tabular-nums mt-1">68%</p>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-1">Conversión asistida</p>
+                </div>
+                <div class="rounded-lg bg-surface p-4 border border-outline-variant">
+                  <p class="font-label text-label-sm text-on-surface-variant">Previsión próxima campaña</p>
+                  <p class="font-title text-title-lg text-verde-bosque mt-1">Temporada Bodas</p>
+                  <p class="font-body text-body-sm text-warning mt-1">Reforzar stock flor blanca</p>
+                </div>
+              </div>
+
+              <!-- Gráfico de ventas y previsión de demanda -->
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 rounded-lg bg-surface p-6 border border-outline-variant flex flex-col gap-5">
+                  <div class="flex items-center justify-between">
+                    <h4 class="font-title text-title-md text-verde-bosque">Distribución de ventas por categoría (Ejemplo)</h4>
+                    <span class="font-mono text-mono-sm text-on-surface-variant">Q1–Q4 · Demo</span>
+                  </div>
+                  <div class="flex flex-col gap-4">
+                    <div class="flex flex-col gap-1.5">
+                      <div class="flex justify-between font-body text-body-sm">
+                        <span>Ramos de flores naturales</span>
+                        <span class="tabular-nums font-label text-verde-bosque">42%</span>
+                      </div>
+                      <div class="h-3 w-full rounded-full bg-beige overflow-hidden">
+                        <div class="h-full bg-verde-bosque rounded-full" style="width: 42%"></div>
+                      </div>
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                      <div class="flex justify-between font-body text-body-sm">
+                        <span>Flores para regalo</span>
+                        <span class="tabular-nums font-label text-verde-bosque">24%</span>
+                      </div>
+                      <div class="h-3 w-full rounded-full bg-beige overflow-hidden">
+                        <div class="h-full bg-secondary rounded-full" style="width: 24%"></div>
+                      </div>
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                      <div class="flex justify-between font-body text-body-sm">
+                        <span>Ramos de novia &amp; Iglesias</span>
+                        <span class="tabular-nums font-label text-verde-bosque">19%</span>
+                      </div>
+                      <div class="h-3 w-full rounded-full bg-beige overflow-hidden">
+                        <div class="h-full bg-rosa-empolvado rounded-full" style="width: 19%"></div>
+                      </div>
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                      <div class="flex justify-between font-body text-body-sm">
+                        <span>Coronas y flores de tela</span>
+                        <span class="tabular-nums font-label text-verde-bosque">15%</span>
+                      </div>
+                      <div class="h-3 w-full rounded-full bg-beige overflow-hidden">
+                        <div class="h-full bg-verde-salvia rounded-full" style="width: 15%"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-5 rounded-lg bg-surface p-6 border border-outline-variant flex flex-col gap-4">
+                  <h4 class="font-title text-title-md text-verde-bosque">Previsión de demanda inteligente</h4>
+                  <ul class="flex flex-col gap-3">
+                    <li class="rounded-md bg-blanco-calido p-3.5 border border-outline-variant">
+                      <p class="font-label text-label-lg text-verde-bosque">Primavera · Feria &amp; Cruces</p>
+                      <p class="font-body text-body-sm text-on-surface-variant">Incremento estimado del +35% en clavel, rosa y flor de temporada.</p>
+                    </li>
+                    <li class="rounded-md bg-blanco-calido p-3.5 border border-outline-variant">
+                      <p class="font-label text-label-lg text-verde-bosque">Día de la Madre</p>
+                      <p class="font-body text-body-sm text-on-surface-variant">Pico de pedidos en centros cerámicos y ramos para regalo.</p>
+                    </li>
+                    <li class="rounded-md bg-blanco-calido p-3.5 border border-outline-variant">
+                      <p class="font-label text-label-lg text-verde-bosque">Todos los Santos</p>
+                      <p class="font-body text-body-sm text-on-surface-variant">Alta rotación en centros funerarios y flores de tela.</p>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. TRAZABILIDAD BLOCKCHAIN Y CÓDIGOS QR -->
+      <section class="py-20 lg:py-24 bg-beige border-y border-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-12">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <span class="font-label text-label-sm uppercase tracking-widest text-secondary">Trazabilidad Blockchain &amp; QR</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-verde-bosque text-balance">
+              El origen de cada flor
+            </h2>
+            <p class="font-body text-body-md text-on-beige text-pretty">
+              Cada ramo incluye una tarjeta con código QR único. Al escanearlo con el móvil, el cliente puede comprobar el recorrido completo de sus flores con total transparencia, confianza y compromiso sostenible.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <!-- Tarjeta QR visual de ejemplo -->
+            <div class="lg:col-span-4 rounded-xl bg-blanco-calido border border-outline-variant p-6 flex flex-col items-center text-center gap-5">
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-secondary-container text-on-secondary-container px-3 py-1 font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">verified</span>
+                <span>Pasaporte floral verificado</span>
+              </span>
+
+              <!-- QR visual SVG limpio -->
+              <div class="p-4 rounded-lg bg-surface border border-outline-variant">
+                <svg viewBox="0 0 120 120" class="w-40 h-40 text-verde-bosque" role="img" aria-label="Código QR de ejemplo para trazabilidad del ramo">
+                  <rect width="120" height="120" fill="none"></rect>
+                  <rect x="8" y="8" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="6"></rect>
+                  <rect x="18" y="18" width="12" height="12" rx="2" fill="currentColor"></rect>
+                  <rect x="80" y="8" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="6"></rect>
+                  <rect x="90" y="18" width="12" height="12" rx="2" fill="currentColor"></rect>
+                  <rect x="8" y="80" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="6"></rect>
+                  <rect x="18" y="90" width="12" height="12" rx="2" fill="currentColor"></rect>
+                  <rect x="50" y="12" width="8" height="8" fill="currentColor"></rect>
+                  <rect x="62" y="12" width="8" height="8" fill="currentColor"></rect>
+                  <rect x="50" y="26" width="8" height="8" fill="currentColor"></rect>
+                  <rect x="12" y="50" width="8" height="8" fill="currentColor"></rect>
+                  <rect x="26" y="50" width="8" height="8" fill="currentColor"></rect>
+                  <rect x="44" y="44" width="14" height="14" rx="2" fill="currentColor"></rect>
+                  <rect x="64" y="48" width="10" height="10" fill="currentColor"></rect>
+                  <rect x="82" y="50" width="12" height="8" fill="currentColor"></rect>
+                  <rect x="102" y="50" width="10" height="10" fill="currentColor"></rect>
+                  <rect x="50" y="68" width="10" height="10" fill="currentColor"></rect>
+                  <rect x="68" y="68" width="12" height="12" fill="currentColor"></rect>
+                  <rect x="88" y="68" width="8" height="8" fill="currentColor"></rect>
+                  <rect x="102" y="72" width="10" height="10" fill="currentColor"></rect>
+                  <rect x="50" y="88" width="12" height="8" fill="currentColor"></rect>
+                  <rect x="70" y="90" width="10" height="12" fill="currentColor"></rect>
+                  <rect x="88" y="86" width="12" height="12" fill="currentColor"></rect>
+                  <rect x="102" y="100" width="10" height="10" fill="currentColor"></rect>
+                </svg>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <span class="font-mono text-mono-sm text-verde-bosque">LOTE #JDC-2026-SEV-087</span>
+                <span class="font-body text-body-sm text-on-surface-variant">Escanea para consultar el origen sostenible</span>
+              </div>
+            </div>
+
+            <!-- Línea temporal de 5 pasos -->
+            <div class="lg:col-span-8 rounded-xl bg-blanco-calido border border-outline-variant p-6 lg:p-8">
+              <ol class="flex flex-col gap-6">
+                <li class="flex items-start gap-4">
+                  <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-verde-bosque text-on-verde-bosque">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">potted_plant</span>
+                  </span>
+                  <div class="flex flex-col gap-1 border-b border-outline-variant pb-4 flex-1">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <h3 class="font-title text-title-md text-verde-bosque">1. Cultivo y plantación</h3>
+                      <span class="font-mono text-mono-sm text-on-surface-variant">Origen controlado · Andalucía</span>
+                    </div>
+                    <p class="font-body text-body-sm text-on-surface-variant">Semillas y esquejes cultivados con riego eficiente y respeto por el suelo agrícola.</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-verde-bosque text-on-verde-bosque">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_cut</span>
+                  </span>
+                  <div class="flex flex-col gap-1 border-b border-outline-variant pb-4 flex-1">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <h3 class="font-title text-title-md text-verde-bosque">2. Recolección</h3>
+                      <span class="font-mono text-mono-sm text-on-surface-variant">Corte al amanecer</span>
+                    </div>
+                    <p class="font-body text-body-sm text-on-surface-variant">Recolección en el punto óptimo de apertura para prolongar la frescura natural.</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-verde-bosque text-on-verde-bosque">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+                  </span>
+                  <div class="flex flex-col gap-1 border-b border-outline-variant pb-4 flex-1">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <h3 class="font-title text-title-md text-verde-bosque">3. Transporte</h3>
+                      <span class="font-mono text-mono-sm text-on-surface-variant">Cadena térmica 4°C</span>
+                    </div>
+                    <p class="font-body text-body-sm text-on-surface-variant">Traslado monitorizado con registro de temperatura y mínima huella logística.</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-verde-bosque text-on-verde-bosque">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+                  </span>
+                  <div class="flex flex-col gap-1 border-b border-outline-variant pb-4 flex-1">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <h3 class="font-title text-title-md text-verde-bosque">4. Llegada a la floristería</h3>
+                      <span class="font-mono text-mono-sm text-on-surface-variant">Camas, Sevilla</span>
+                    </div>
+                    <p class="font-body text-body-sm text-on-surface-variant">Recepción, hidratación y control de calidad tallo a tallo en nuestro taller.</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-rosa-empolvado text-on-rosa-empolvado">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true" data-original-icon="bouquet">circle</span>
+                  </span>
+                  <div class="flex flex-col gap-1 flex-1">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <h3 class="font-title text-title-md text-verde-bosque">5. Elaboración del ramo</h3>
+                      <span class="font-mono text-mono-sm text-on-surface-variant">Artesanía certificada</span>
+                    </div>
+                    <p class="font-body text-body-sm text-on-surface-variant">Composición a mano por nuestros floristas y vinculación con su código QR único.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. REALIDAD AUMENTADA Y EXPERIENCIA 3D -->
+      <section class="py-20 lg:py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-10">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <span class="font-label text-label-sm uppercase tracking-widest text-secondary">Realidad aumentada &amp; 3D</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-verde-bosque text-balance">
+                Visualiza tu ramo antes de elegirlo
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                Selecciona una composición, rótala en 360° para observar cada detalle y previsualiza cómo luciría en un espacio real antes de hacer tu encargo.
+              </p>
+            </div>
+            <button id="ar-launch-btn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="self-start inline-flex items-center justify-center gap-2 rounded-full bg-verde-bosque text-on-verde-bosque px-6 py-3 transition-colors duration-state-change hover:bg-secondary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_in_ar</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Probar experiencia 3D</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            <!-- Selector de ramo -->
+            <div class="lg:col-span-4 flex flex-col gap-4">
+              <h3 class="font-title text-title-md text-verde-bosque">1. Selecciona un ramo</h3>
+
+              <button type="button" data-ar-name="Ramo Brisa de Camas" class="ar-select-btn rounded-lg bg-blanco-calido border-2 border-verde-bosque p-4 text-left flex items-center gap-4 transition-colors duration-state-change">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvH5avFo3HRzgPsMkrBufxTbG4uL9vYaKyO2BEIxqnxx2bA9cMYLPUNPTrFjSViRxLvfd5lDBEsy3ac6wcrDWuTL5TMzoRTbdsDjUvhPSsB5gwxCQLm2V3JOXfvJNbvf18IMt3kU4N8aq3UujG6sGD3haE4Hzuo1k-uLTFIp1y8huk_yL6oarbwKf8d2Fz-oAXSA_hQwrQvlIid-sRG5bQwVb5xNm5-Z6nKg0x5_8GUPthymrwGgQh47di8a2F" alt="Ramo Brisa de Camas" class="w-16 h-16 object-cover rounded-md shrink-0">
+                <div>
+                  <p class="font-title text-title-md text-verde-bosque">Ramo Brisa de Camas</p>
+                  <p class="font-body text-body-sm text-on-surface-variant">Rosas crema y eucalipto</p>
+                </div>
+              </button>
+
+              <button type="button" data-ar-name="Centro Cerámica &amp; Peonías" class="ar-select-btn rounded-lg bg-blanco-calido border border-outline-variant p-4 text-left flex items-center gap-4 hover:bg-beige transition-colors duration-state-change">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvInwVjRh0gUmm_uun6me1GtV033QJguvcIU80MgLoIvSjWtLGfJ-jo9dMojnvRNoYgklURu8XxvpooLy2t9itfXuDEA5u5hIPG-54Gtuv9HsFfYZcteD3AEq7hu7p7b-yCEY8ylI77gpeKIUbYKjHxgJoniSx34VVDgr1ljFHtS9Pk-PwXjxYdAdbxJBN6q4rpmTDnboZfUyjQk-x9s7wT0PRZWs85RZJRvI-N0mk_PVuTmx4y-z63Edj" alt="Centro Cerámica y Peonías" class="w-16 h-16 object-cover rounded-md shrink-0">
+                <div>
+                  <p class="font-title text-title-md text-verde-bosque">Centro Cerámica &amp; Peonías</p>
+                  <p class="font-body text-body-sm text-on-surface-variant">Ideal para mesa o recibidor</p>
+                </div>
+              </button>
+
+              <button type="button" data-ar-name="Ramo Nupcial Jardín de Seda" class="ar-select-btn rounded-lg bg-blanco-calido border border-outline-variant p-4 text-left flex items-center gap-4 hover:bg-beige transition-colors duration-state-change">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgCEIXNovss7RQzoUydzExezIt4-l9gWJ6QWTubN2CtO3eVunX39kXDoDFTe8JsU6f0AhXMvRoF3nWGfKRaKgX_GcjM8Ey7lKZuPwBkvUnu6ob6CruUx--l46ErOvgzklk2t2Wi-XHZx2hRFLmENR6m51nDYX_-wWa3Ege_hfUWyE1NbvyCgtvNvL3z25UmMMI_cb6-8Kiyd_svYWMTOKG5sqHwKbf2bAX3IkUcKyaHmQBxmkgrL7c79Q" alt="Ramo Nupcial Jardín de Seda" class="w-16 h-16 object-cover rounded-md shrink-0">
+                <div>
+                  <p class="font-title text-title-md text-verde-bosque">Ramo Nupcial Jardín de Seda</p>
+                  <p class="font-body text-body-sm text-on-surface-variant">Colección novias</p>
+                </div>
+              </button>
+
+              <div class="rounded-lg bg-beige p-4 flex flex-col gap-3 mt-auto">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-sm text-verde-bosque">Modo de vista</span>
+                  <button id="ar-room-toggle" type="button" class="font-label text-label-sm text-verde-bosque underline underline-offset-4">
+                    Cambiar a vista en salón
+                  </button>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label for="ar-rotate-range" class="font-body text-body-sm text-on-beige flex justify-between">
+                    <span>Rotar y observar el ramo</span>
+                    <span id="ar-angle-label" class="font-mono text-mono-sm tabular-nums">0°</span>
+                  </label>
+                  <input id="ar-rotate-range" type="range" min="-45" max="45" value="0" class="w-full accent-verde-bosque">
+                </div>
+              </div>
+            </div>
+
+            <!-- Espacio amplio para el visor 3D -->
+            <div class="lg:col-span-8 rounded-xl border border-outline-variant bg-blanco-calido overflow-hidden relative min-h-[420px] flex flex-col justify-between">
+              <img id="ar-room-bg" src="https://lh3.googleusercontent.com/aida/ALJJyrD5_fHNOE2x61nW-xg10Ls35cl4Cml1nsQXK-MvPQ0Uprm7RCHXlmt27y8TEhtT_V4GKUDY93Qf9cnrBg38vHnpSw59P36nLmWEpSXTnAZERmYHgyC3OzK0k5pOx0O4NvWipsiGc4-tK8SrMw77_tkhp42OB9ZlbFxtGbSTAIiy9QzjH4Z0nehuYOYkUfkl5WDeZK7zInUwmrFOlFhbNxHRm0yHGTyBGuielByQuhiF8qUAjIrbNnxT9i4" alt="Previsualización en salón luminoso" hidden class="absolute inset-0 w-full h-full object-cover">
+              <div class="relative z-10 p-5 flex items-center justify-between">
+                <span id="ar-active-title" class="rounded-full bg-blanco-calido/90 border border-outline-variant px-4 py-1.5 font-label text-label-sm text-verde-bosque">
+                  Visor 3D · Ramo Brisa de Camas
+                </span>
+                <span class="rounded-full bg-verde-bosque text-on-verde-bosque px-3 py-1 font-mono text-mono-sm">
+                  360° AR Ready
+                </span>
+              </div>
+
+              <div class="relative z-10 flex-1 flex items-center justify-center p-8">
+                <div id="ar-stage-card" class="transition-transform duration-state-change" style="transform: perspective(900px) rotateY(0deg);">
+                  <img id="ar-preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDvH5avFo3HRzgPsMkrBufxTbG4uL9vYaKyO2BEIxqnxx2bA9cMYLPUNPTrFjSViRxLvfd5lDBEsy3ac6wcrDWuTL5TMzoRTbdsDjUvhPSsB5gwxCQLm2V3JOXfvJNbvf18IMt3kU4N8aq3UujG6sGD3haE4Hzuo1k-uLTFIp1y8huk_yL6oarbwKf8d2Fz-oAXSA_hQwrQvlIid-sRG5bQwVb5xNm5-Z6nKg0x5_8GUPthymrwGgQh47di8a2F" alt="Representación 3D del ramo seleccionado" class="w-64 sm:w-80 aspect-[4/3] object-cover rounded-xl shadow-lg border-4 border-blanco-calido">
+                </div>
+              </div>
+
+              <div class="relative z-10 p-5 flex flex-wrap items-center justify-between gap-3 bg-surface/90 border-t border-outline-variant">
+                <span class="font-body text-body-sm text-on-surface-variant">Desliza el control para rotar el ángulo o alterna la vista en un espacio real.</span>
+                <span class="font-label text-label-sm text-verde-bosque">Escala real 1:1</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. TECNOLOGÍA Y SOSTENIBILIDAD -->
+      <section id="tecnologia" class="py-20 lg:py-24 bg-surface-container-low border-y border-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-12">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <span class="font-label text-label-sm uppercase tracking-widest text-secondary">Tecnología y sostenibilidad</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-verde-bosque text-balance">
+              Innovación silenciosa al servicio de la naturaleza
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              Integramos cuatro pilares tecnológicos para cuidar cada flor, reducir el desperdicio y acercar la experiencia digital a nuestra tienda de Camas.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <!-- Nube -->
+            <article class="rounded-xl bg-blanco-calido border border-outline-variant p-6 flex flex-col gap-4 h-full">
+              <span class="flex h-12 w-12 items-center justify-center rounded-full bg-secondary-container text-on-secondary-container">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">cloud_done</span>
+              </span>
+              <h3 class="font-title text-title-lg text-verde-bosque">Nube</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Almacenamiento digital seguro de clientes, ventas e inventario en tiempo real para ofrecer un servicio ágil y sin errores.
+              </p>
+            </article>
+
+            <!-- Robotización -->
+            <article class="rounded-xl bg-blanco-calido border border-outline-variant p-6 flex flex-col gap-4 h-full">
+              <span class="flex h-12 w-12 items-center justify-center rounded-full bg-secondary-container text-on-secondary-container">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">precision_manufacturing</span>
+              </span>
+              <h3 class="font-title text-title-lg text-verde-bosque">Robotización</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Automatización de procesos de recolección y transporte que protege los tallos delicados y optimiza los tiempos de entrega.
+              </p>
+            </article>
+
+            <!-- Gemelos digitales -->
+            <article class="rounded-xl bg-blanco-calido border border-outline-variant p-6 flex flex-col gap-4 h-full">
+              <span class="flex h-12 w-12 items-center justify-center rounded-full bg-secondary-container text-on-secondary-container">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">thermostat</span>
+              </span>
+              <h3 class="font-title text-title-lg text-verde-bosque">Gemelos digitales</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Simulación continua de temperatura y humedad en cámara para conservar las flores frescas durante más días.
+              </p>
+            </article>
+
+            <!-- NFC -->
+            <article class="rounded-xl bg-blanco-calido border border-outline-variant p-6 flex flex-col gap-4 h-full">
+              <span class="flex h-12 w-12 items-center justify-center rounded-full bg-rosa-empolvado text-on-rosa-empolvado">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">contactless</span>
+              </span>
+              <h3 class="font-title text-title-lg text-verde-bosque">NFC en tienda</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">
+                Acercando el móvil a un dispositivo en el mostrador, el cliente accede directamente a las reseñas y puede dejar su valoración.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. OPINIONES Y RESEÑAS -->
+      <section class="py-20 lg:py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-10">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <span class="font-label text-label-sm uppercase tracking-widest text-secondary">Opiniones y reseñas</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-verde-bosque text-balance">
+                Lo que valoran quienes confían en nuestro taller
+              </h2>
+              <p class="font-body text-body-sm text-on-surface-variant">
+                Testimonios de ejemplo ilustrativos (contenido editable, no corresponden a valoraciones reales verificadas).
+              </p>
+            </div>
+            <button id="open-review-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="self-start inline-flex items-center justify-center gap-2 rounded-full bg-verde-bosque text-on-verde-bosque px-6 py-3 transition-colors duration-state-change hover:bg-secondary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">rate_review</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Déjanos tu opinión</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article class="rounded-xl bg-blanco-calido border border-outline-variant p-6 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <div class="flex text-warning" aria-label="5 de 5 estrellas">
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                  </div>
+                  <span class="font-label text-label-sm text-on-surface-variant">Ejemplo</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface text-pretty">
+                  «Encargamos la decoración de nuestra boda y el ramo de novia. El trato cercano desde el primer día y el resultado superaron todo lo imaginado.»
+                </p>
+              </div>
+              <p class="font-title text-title-md text-verde-bosque">Carmen &amp; Javier · Ejemplo</p>
+            </article>
+
+            <article class="rounded-xl bg-blanco-calido border border-outline-variant p-6 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <div class="flex text-warning" aria-label="5 de 5 estrellas">
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                  </div>
+                  <span class="font-label text-label-sm text-on-surface-variant">Ejemplo</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface text-pretty">
+                  «Me encantó poder escanear el código QR del ramo y ver de dónde venían las flores. Un detalle precioso que une tradición y cuidado.»
+                </p>
+              </div>
+              <p class="font-title text-title-md text-verde-bosque">Lucía M. · Ejemplo</p>
+            </article>
+
+            <article class="rounded-xl bg-blanco-calido border border-outline-variant p-6 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <div class="flex text-warning" aria-label="5 de 5 estrellas">
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined star-filled text-title-md" aria-hidden="true">star</span>
+                  </div>
+                  <span class="font-label text-label-sm text-on-surface-variant">Ejemplo</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface text-pretty">
+                  «Siempre atentos por WhatsApp cuando necesito un centro para regalo en el mismo día. Flores fresquísimas que duran semanas.»
+                </p>
+              </div>
+              <p class="font-title text-title-md text-verde-bosque">Antonio R. · Ejemplo</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. CONTACTO -->
+      <section id="contacto" class="py-20 lg:py-24 bg-beige border-t border-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <span class="font-label text-label-sm uppercase tracking-widest text-secondary">Contacto</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-verde-bosque text-balance">
+              Estamos en Camas para acompañarte
+            </h2>
+            <p class="font-body text-body-md text-on-beige text-pretty">
+              Llámanos, escríbenos por WhatsApp o visítanos en nuestra floristería en Camas, Sevilla. Estaremos encantados de asesorarte.
+            </p>
+
+            <div class="flex flex-col gap-4">
+              <a href="tel:+34954391316" class="rounded-xl bg-blanco-calido border border-outline-variant p-5 flex items-center gap-4 hover:bg-surface transition-colors duration-state-change">
+                <span class="flex h-11 w-11 items-center justify-center rounded-full bg-verde-bosque text-on-verde-bosque shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                </span>
+                <div>
+                  <p class="font-label text-label-sm text-on-surface-variant">Teléfono fijo</p>
+                  <p class="font-title text-title-lg text-verde-bosque tabular-nums">954 391 316</p>
+                </div>
+              </a>
+
+              <a href="https://wa.me/34695636349" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-blanco-calido border border-outline-variant p-5 flex items-center gap-4 hover:bg-surface transition-colors duration-state-change">
+                <span class="flex h-11 w-11 items-center justify-center rounded-full bg-verde-bosque text-on-verde-bosque shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                </span>
+                <div>
+                  <p class="font-label text-label-sm text-on-surface-variant">WhatsApp directo</p>
+                  <p class="font-title text-title-lg text-verde-bosque tabular-nums">695 636 349</p>
+                </div>
+              </a>
+
+              <div class="rounded-xl bg-blanco-calido border border-outline-variant p-5 flex items-center gap-4">
+                <span class="flex h-11 w-11 items-center justify-center rounded-full bg-rosa-empolvado text-on-rosa-empolvado shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                </span>
+                <div>
+                  <p class="font-label text-label-sm text-on-surface-variant">Ubicación</p>
+                  <p class="font-title text-title-md text-verde-bosque">Camas, Sevilla (España)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 rounded-xl bg-blanco-calido border border-outline-variant p-6 lg:p-8 flex flex-col gap-6">
+            <h3 class="font-headline text-headline-md text-verde-bosque">Envíanos tu consulta</h3>
+            <form id="contact-form" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="flex flex-col gap-1.5">
+                <label for="contact-name" class="font-label text-label-sm text-verde-bosque">Nombre</label>
+                <input id="contact-name" type="text" required placeholder="Tu nombre" class="rounded-md border border-outline-variant bg-surface px-4 py-2.5 font-body text-body-md text-on-surface focus:border-verde-bosque focus:ring-verde-bosque">
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <label for="contact-phone" class="font-label text-label-sm text-verde-bosque">Teléfono o WhatsApp</label>
+                <input id="contact-phone" type="tel" required placeholder="600 000 000" class="rounded-md border border-outline-variant bg-surface px-4 py-2.5 font-body text-body-md text-on-surface focus:border-verde-bosque focus:ring-verde-bosque">
+              </div>
+              <div class="sm:col-span-2 flex flex-col gap-1.5">
+                <label for="contact-occasion" class="font-label text-label-sm text-verde-bosque">Motivo o categoría</label>
+                <select id="contact-occasion" class="rounded-md border border-outline-variant bg-surface px-4 py-2.5 font-body text-body-md text-on-surface focus:border-verde-bosque focus:ring-verde-bosque">
+                  <option>Ramos de flores naturales</option>
+                  <option>Flores para regalo</option>
+                  <option>Coronas y centros funerarios</option>
+                  <option>Ramos de novia</option>
+                  <option>Decoración de iglesias y salones</option>
+                  <option>Flores de tela</option>
+                </select>
+              </div>
+              <div class="sm:col-span-2 flex flex-col gap-1.5">
+                <label for="contact-msg" class="font-label text-label-sm text-verde-bosque">Cuéntanos qué necesitas</label>
+                <textarea id="contact-msg" rows="4" placeholder="Fecha aproximada, colores preferidos o cualquier detalle..." class="rounded-md border border-outline-variant bg-surface px-4 py-2.5 font-body text-body-md text-on-surface focus:border-verde-bosque focus:ring-verde-bosque"></textarea>
+              </div>
+              <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-4 pt-2">
+                <p id="contact-feedback" class="font-body text-body-sm text-success" hidden>¡Mensaje preparado! También puedes escribirnos al 695 636 349.</p>
+                <button type="submit" class="inline-flex items-center justify-center gap-2 rounded-full bg-verde-bosque text-on-verde-bosque px-7 py-3 font-label text-label-lg hover:bg-secondary transition-colors duration-state-change ml-auto">
+                  <span>Enviar consulta</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-verde-bosque text-on-verde-bosque py-12">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-title-lg text-rosa-empolvado" aria-hidden="true">spa</span>
+            <span class="font-headline text-title-lg text-blanco-calido">El Jardín de Camas</span>
+          </div>
+          <p class="font-body text-body-sm text-verde-salvia">
+            Floristería en Camas, Sevilla (España) · Desde 1987 · Tel. 954 391 316 · WhatsApp 695 636 349
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="#inicio" class="font-label text-label-sm text-crema hover:text-rosa-empolvado">Inicio</a>
+          <a href="#historia" class="font-label text-label-sm text-crema hover:text-rosa-empolvado">Nuestra historia</a>
+          <a href="#catalogo" class="font-label text-label-sm text-crema hover:text-rosa-empolvado">Catálogo</a>
+          <a href="#tecnologia" class="font-label text-label-sm text-crema hover:text-rosa-empolvado">Tecnología</a>
+          <a href="#contacto" class="font-label text-label-sm text-crema hover:text-rosa-empolvado">Contacto</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- MODAL DE DETALLES DEL PRODUCTO / OPINIÓN -->
+  <div id="info-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 flex items-center justify-center bg-verde-bosque/60 p-4">
+    <div class="w-full max-w-lg rounded-xl bg-blanco-calido border border-outline-variant p-6 lg:p-8 flex flex-col gap-5 shadow-xl">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modal-eyebrow" class="font-label text-label-sm text-secondary">Detalle del producto</span>
+          <h3 id="modal-title" class="font-headline text-headline-md text-verde-bosque mt-1">Título</h3>
+        </div>
+        <button id="modal-close-btn" type="button" aria-label="Cerrar ventana" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-outline-variant text-verde-bosque hover:bg-beige">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="modal-body" class="font-body text-body-md text-on-surface text-pretty"></p>
+      <div class="flex flex-wrap items-center justify-end gap-3 pt-2">
+        <button id="modal-cancel-btn" type="button" class="rounded-full border border-verde-bosque text-verde-bosque px-5 py-2.5 font-label text-label-lg hover:bg-beige">Cerrar</button>
+        <a id="modal-wa-link" href="https://wa.me/34695636349" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-verde-bosque text-on-verde-bosque px-5 py-2.5 font-label text-label-lg hover:bg-secondary">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+          <span>Consultar por WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+
+
+</body></html>

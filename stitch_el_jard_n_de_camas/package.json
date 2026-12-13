@@ -1,0 +1,16 @@
+{
+  "name": "el-jardin-de-camas",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.10",
+    "autoprefixer": "^10.4.21",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.7"
+  }
+}
